@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="financia-ai-financas-pessoais-banner.png" alt="FinanCIA App de Organização de Finanças Pessoais com Vibe Coding Banner" width="100%">
+  <img src="1795839379868.gif" alt="FinanCIA — Organize as Suas Finanças com o Poder da IA" title="FinanCIA — Organize as Suas Finanças com o Poder da IA" width="100%">
 </p>
 
 <p align="center">
