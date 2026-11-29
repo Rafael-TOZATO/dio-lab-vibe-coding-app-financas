@@ -2,24 +2,23 @@
   <img src="1795839379868.gif" alt="FinanCIA — Organize as Suas Finanças com o Poder da IA" title="FinanCIA — Organize as Suas Finanças com o Poder da IA" width="100%">
 </p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Status-AI%20Engineer-success?style=for-the-badge&logo=git" alt="Status">
-  <img src="https://img.shields.io/badge/Qualidade-ISO%209001-blue?style=for-the-badge&logo=checkmarx&logoColor=white" alt="ISO 9001">
-  <img src="https://img.shields.io/badge/Governança-Indústria%204.0-orange?style=for-the-badge&logo=databricks&logoColor=white" alt="Indústria 4.0">
-  <img src="https://img.shields.io/badge/Python-%20AI-yellow?style=for-the-badge&logo=python&logoColor=white" alt="Python & IA">
-  <img src="https://img.shields.io/badge/Lean%20Six%20Sigma-Green%20Belt-purple?style=for-the-badge&logo=ercot&logoColor=white" alt="Lean Six Sigma">
-</p>
-
 # 💸 FinanCIA — App de Organização de Finanças Pessoais com Vibe Coding
 
 > **AI Engineer | Especialista em Governança 4.0 e Qualidade | Engenheiro Químico**  
 > [Mauá, SP](mailto:ornelas.tozato@gmail.com) | [LinkedIn](https://www.linkedin.com/in/rafaeltozato81) | [GitHub](https://github.com/Rafael-TOZATO) | [Portfólio PWA](https://tozato-dev-hub.vercel.app) | [Medium](https://medium.com/@ornelas.tozato)
 
-[![DIO](https://img.shields.io/badge/DIO-Lab%20Vibe%20Coding-blue)](https://www.dio.me/)
-[![IA](https://img.shields.io/badge/IA-Copilot%20%7C%20Lovable-purple)](https://github.com/Rafael-TOZATO/dio-lab-vibe-coding-app-financas)
-[![Status](https://img.shields.io/badge/Status-MVP%20Conceitual-green)](https://github.com/Rafael-TOZATO/dio-lab-vibe-coding-app-financas)
-[![Branch](https://img.shields.io/badge/Branch-main-orange)](https://github.com/Rafael-TOZATO/dio-lab-vibe-coding-app-financas)
-![Branch Protection](https://img.shields.io/badge/branch%20protection-active-success)
+<p align="center">
+  <a href="https://www.dio.me/">
+    <img src="https://img.shields.io/badge/DIO-Lab%20Vibe%20Coding-2563EB?style=flat-square" alt="DIO Lab Vibe Coding">
+  </a>
+  <a href="https://github.com/Rafael-TOZATO/dio-lab-vibe-coding-app-financas">
+    <img src="https://img.shields.io/badge/IA-Copilot%20%7C%20Lovable-7c3aed?style=flat-square" alt="IA Copilot e Lovable">
+  </a>
+  <a href="https://github.com/Rafael-TOZATO/dio-lab-vibe-coding-app-financas">
+    <img src="https://img.shields.io/badge/Status-MVP%20Conceitual-16a34a?style=flat-square" alt="Status MVP Conceitual">
+  </a>
+  <img src="https://img.shields.io/badge/Finan%C3%A7as%20Pessoais-IA-0284c7?style=flat-square" alt="Finanças Pessoais e IA">
+</p>
 
 > Projeto desenvolvido como parte do desafio App de Organização de Finanças Pessoais com Vibe Coding, utilizando IA como parceira para transformar uma ideia de produto em um conceito de MVP.
 
