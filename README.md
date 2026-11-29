@@ -2,27 +2,22 @@
   <img src="1795839379868.gif" alt="FinanCIA — Organize as Suas Finanças com o Poder da IA" title="FinanCIA — Organize as Suas Finanças com o Poder da IA" width="100%">
 </p>
 
-# 💸 FinanCIA — App de Organização de Finanças Pessoais com Vibe Coding
-
-> **AI Engineer | Especialista em Governança 4.0 e Qualidade | Engenheiro Químico**  
-> [Mauá, SP](mailto:ornelas.tozato@gmail.com) | [LinkedIn](https://www.linkedin.com/in/rafaeltozato81) | [GitHub](https://github.com/Rafael-TOZATO) | [Portfólio PWA](https://tozato-dev-hub.vercel.app) | [Medium](https://medium.com/@ornelas.tozato)
-
 <p align="center">
   <a href="https://www.dio.me/">
-    <img src="https://img.shields.io/badge/DIO-Lab%20Vibe%20Coding-2563EB?style=flat-square" alt="DIO Lab Vibe Coding">
+    <img src="https://img.shields.io/badge/DIO-Lab%20Vibe%20Coding-2563EB?style=for-the-badge" alt="DIO Lab Vibe Coding">
   </a>
   <a href="https://github.com/Rafael-TOZATO/dio-lab-vibe-coding-app-financas">
-    <img src="https://img.shields.io/badge/IA-Copilot%20%7C%20Lovable-7c3aed?style=flat-square" alt="IA Copilot e Lovable">
+    <img src="https://img.shields.io/badge/IA-Copilot%20%7C%20Lovable-7C3AED?style=for-the-badge" alt="IA Copilot e Lovable">
   </a>
   <a href="https://github.com/Rafael-TOZATO/dio-lab-vibe-coding-app-financas">
-    <img src="https://img.shields.io/badge/Status-MVP%20Conceitual-16a34a?style=flat-square" alt="Status MVP Conceitual">
+    <img src="https://img.shields.io/badge/Status-MVP%20Conceitual-16A34A?style=for-the-badge" alt="Status MVP Conceitual">
   </a>
-  <img src="https://img.shields.io/badge/Finan%C3%A7as%20Pessoais-IA-0284c7?style=flat-square" alt="Finanças Pessoais e IA">
+  <img src="https://img.shields.io/badge/Finan%C3%A7as%20Pessoais-IA-0284C7?style=for-the-badge" alt="Finanças Pessoais e IA">
 </p>
 
-> Projeto desenvolvido como parte do desafio App de Organização de Finanças Pessoais com Vibe Coding, utilizando IA como parceira para transformar uma ideia de produto em um conceito de MVP.
+# 💸 FinanCIA — App de Organização de Finanças Pessoais com Vibe Coding
 
----
+> Projeto desenvolvido como parte do desafio App de Organização de Finanças Pessoais com Vibe Coding, utilizando IA como parceira para transformar uma ideia de produto em um conceito de MVP.
 
 ## 📌 Sobre o projeto
 
@@ -32,8 +27,6 @@ O conceito utiliza um Agente Financeiro para interpretar informações, organiza
 
 O projeto segue a abordagem de Vibe Coding: primeiro definir claramente o problema, o público, as funcionalidades e o comportamento esperado; depois utilizar ferramentas de IA para explorar a solução, o fluxo de telas e o MVP.
 
----
-
 ## 🎯 Problema
 
 Muitas pessoas têm dificuldade para manter uma rotina de organização financeira porque o processo tradicional exige registros manuais, categorização de despesas e acompanhamento constante.
@@ -42,16 +35,12 @@ O objetivo do conceito é tornar essa interação mais simples:
 
 > usuário conversa → IA interpreta → dados são organizados → objetivos são acompanhados → informações são apresentadas de forma simples.
 
----
-
 ## 👥 Público-alvo
 
 - Pessoas que estão começando a organizar a vida financeira.
 - Usuários que desejam reduzir o uso de planilhas e controles manuais.
 - Pessoas que preferem interações conversacionais.
 - Usuários que querem acompanhar metas financeiras de forma simples.
-
----
 
 ## 🧠 PRD — Product Requirements Document
 
@@ -75,17 +64,12 @@ O controle financeiro tradicional pode exigir muitos lançamentos manuais, categ
 4. **Agente Financeiro:** Assistente conversacional inteligente que interpreta mensagens, analisa dados, orienta o usuário e mantém total transparência (sem solicitar senhas ou dados sensíveis).
 5. **Relatórios simples:** Visão visual e objetiva de entradas, saídas, saldo, categorias e metas.
 
----
-
 ## 🖥️ Fluxo de Telas e MVP
 * **Dashboard:** Visão geral da situação financeira (saldo, entradas, saídas e metas).
 * **Agente Financeiro:** Interface de chat conversacional.
 * **Movimentações:** Histórico detalhado com filtros.
 * **Metas:** Acompanhamento de prazos e valores desejados.
 * **Relatórios:** Evolução de receitas e despesas.
-
----
-
 
 Organize o resultado considerando funcionalidades prioritárias, recursos necessários e critérios de validação.
 
@@ -96,8 +80,6 @@ Aprimore o conceito do FinanCIA mantendo o foco em simplicidade, linguagem natur
 Melhore a experiência do Agente Financeiro, o fluxo de telas e a apresentação das informações.
 
 Evite funcionalidades desnecessárias para o MVP e mantenha o projeto adequado para uma demonstração conceitual utilizando dados fictícios.
-
----
 
 🧪 Evidências do processo
 
@@ -127,8 +109,6 @@ Evidências — Copilot
 
 A etapa de refinamento dos prompts com o Microsoft Copilot faz parte do processo de desenvolvimento e será documentada com os respectivos registros visuais das interações.
 
----
-
 📚 Reflexão sobre o processo
 
 O desenvolvimento do FinanCIA demonstrou como ferramentas de Inteligência Artificial podem atuar como parceiras durante as diferentes etapas de concepção de um produto digital.
@@ -142,8 +122,6 @@ O uso do Lovable permitiu transformar os requisitos em uma representação visua
 Um dos principais aprendizados foi perceber que a qualidade do resultado depende diretamente da clareza do contexto, dos requisitos e das instruções fornecidas às ferramentas de IA.
 
 Também ficou evidente que a IA funciona melhor como parceira de desenvolvimento e exploração quando existe uma definição clara do problema, do público e dos objetivos do produto.
-
----
 
 ✅ Resultado
 
@@ -166,25 +144,20 @@ O projeto contempla:
 
 O projeto demonstra, na prática, como o Vibe Coding pode ser utilizado para transformar uma ideia inicial em uma proposta de produto estruturada utilizando ferramentas de Inteligência Artificial.
 
----
-
 🔗 Repositório
 
 Este projeto está disponível publicamente no GitHub:
 
 https://github.com/Rafael-TOZATO/dio-lab-vibe-coding-app-financas
 
----
-
 📝 Observação
 
 Este projeto foi desenvolvido como atividade prática do desafio App de Organização de Finanças Pessoais com Vibe Coding da DIO.
 
----
-
-**Rafael Ornelas Tozato**
-
-Engenharia Química | Garantia da Qualidade | Governança 4.0
+<p align="center">
+  <b>Rafael Ornelas Tozato</b><br>
+  Engenharia Química | Garantia da Qualidade | Governança 4.0
+</p>
 
 ## 📬 CONTATOS E PERFIS
 
@@ -210,3 +183,4 @@ Engenharia Química | Garantia da Qualidade | Governança 4.0
 
 📬 **CONTACT**
 * **E-mail:**<br>ornelas.tozato@gmail.com
+  
